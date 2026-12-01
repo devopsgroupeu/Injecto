@@ -37,13 +37,14 @@ ARG TERRAFORM_SHA256_AMD64=e6f16b2f0b137ee5729caa8c4e79a3bae4ee261acd198a1fcfa85
 ARG TERRAFORM_SHA256_ARM64=858e08c181a76b6b223e8c767a8e983922eebe2d062db949a2de66ce040c368c
 
 # Install git for repository cloning and terraform for formatting.
-# zlib1g: Debian security fix the pinned base digest does not carry yet.
-#   CVE-2026-85091, fixed in 1:1.3.dfsg+really1.3.1-1+deb13u1.
-#   Remove `--only-upgrade zlib1g` once Dependabot bumps the digest to a
-#   rebuild that includes it.
+# Debian security fixes the pinned base digest does not carry yet:
+#   zlib1g   CVE-2026-85091,  fixed in 1:1.3.dfsg+really1.3.1-1+deb13u1
+#   libzstd1 CVE-2026-124851, fixed in 1.5.7+dfsg-1+deb13u1
+#   Remove a package from `--only-upgrade` once Dependabot bumps the digest to
+#   a rebuild that includes its fix.
 RUN apt-get update && \
     apt-get install -y --no-install-recommends git wget unzip && \
-    apt-get install -y --no-install-recommends --only-upgrade zlib1g && \
+    apt-get install -y --no-install-recommends --only-upgrade zlib1g libzstd1 && \
     arch="$(dpkg --print-architecture)" && \
     case "$arch" in \
       amd64) sha256="$TERRAFORM_SHA256_AMD64" ;; \
