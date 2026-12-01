@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.13.13](https://github.com/devopsgroupeu/Injecto/compare/v0.13.12...v0.13.13) (2026-12-01)
+
+### 🏗️ Build System
+
+* **deps:** bump the pip group across 1 directory with 3 updates ([#63](https://github.com/devopsgroupeu/Injecto/issues/63)) ([db56e8b](https://github.com/devopsgroupeu/Injecto/commit/db56e8b87b25b21b5b0884ccce6edad1f1aefe51))
+
 ## [0.13.12](https://github.com/devopsgroupeu/Injecto/compare/v0.13.11...v0.13.12) (2026-12-01)
 
 ### 🐛 Bug Fixes
