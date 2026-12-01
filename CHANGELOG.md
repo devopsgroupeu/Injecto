@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.13.12](https://github.com/devopsgroupeu/Injecto/compare/v0.13.11...v0.13.12) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* **image:** upgrade libzstd1 for CVE-2026-124851 ([#64](https://github.com/devopsgroupeu/Injecto/issues/64)) ([757fe1f](https://github.com/devopsgroupeu/Injecto/commit/757fe1fadbdfad658f94665997acb4aa674b195b))
+
+### 🏗️ Build System
+
+* **image:** supply chain gates, UID 1000 and hash-pinned dependencies (OP-191) ([#61](https://github.com/devopsgroupeu/Injecto/issues/61)) ([faf5a33](https://github.com/devopsgroupeu/Injecto/commit/faf5a33b0dff2ea9a6c614461221b3050d022e24))
+
 ## [0.13.11](https://github.com/devopsgroupeu/Injecto/compare/v0.13.10...v0.13.11) (2026-11-13)
 
 ### 🏗️ Build System
