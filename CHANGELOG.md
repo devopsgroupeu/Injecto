@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.13.14](https://github.com/devopsgroupeu/Injecto/compare/v0.13.13...v0.13.14) (2026-12-10)
+
+### 🏗️ Build System
+
+* **deps:** bump python from `65a65fc` to `41ffdbb` ([#69](https://github.com/devopsgroupeu/Injecto/issues/69)) ([3b7cc5d](https://github.com/devopsgroupeu/Injecto/commit/3b7cc5d53105004fc85aa6f315b8de84b3cc923a))
+
 ## [0.13.13](https://github.com/devopsgroupeu/Injecto/compare/v0.13.12...v0.13.13) (2026-12-01)
 
 ### 🏗️ Build System
