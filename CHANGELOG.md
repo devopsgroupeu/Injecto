@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.13.16](https://github.com/devopsgroupeu/Injecto/compare/v0.13.15...v0.13.16) (2026-12-17)
+
+### 🐛 Bug Fixes
+
+* **image:** upgrade shadow-utils and ignore Go CVEs in the terraform binary ([#78](https://github.com/devopsgroupeu/Injecto/issues/78)) ([3fd48af](https://github.com/devopsgroupeu/Injecto/commit/3fd48affe6957a5ebaad161f50e7f9831088675f))
+
 ## [0.13.15](https://github.com/devopsgroupeu/Injecto/compare/v0.13.14...v0.13.15) (2026-12-10)
 
 ### 🏗️ Build System
