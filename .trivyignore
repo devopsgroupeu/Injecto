@@ -13,3 +13,16 @@
 #   CVE-2026-85091 exp:2027-01-31
 #
 # No wildcards, no package-wide ignores, no entries without a CVE/GHSA id.
+
+# Go standard library and golang.org/x/net in /usr/local/bin/terraform: the
+# newest Terraform (1.17.3, 2026-12-02) is still built with go1.26.11 and x/net
+# v0.62.0; the fixes are in go1.26.12 and x/net 0.64.0. All five are in HTTP,
+# MIME header and IDNA hostname handling. Injecto runs only `terraform fmt
+# -recursive` on local files (injecto/formatting.py), which makes no network
+# request. Remove when a Terraform release built with go >= 1.26.12 is pinned
+# in the Dockerfile. OP-191
+CVE-2026-97044 exp:2027-01-31
+CVE-2026-97047 exp:2027-01-31
+CVE-2026-97048 exp:2027-01-31
+CVE-2026-97049 exp:2027-01-31
+CVE-2026-97053 exp:2027-01-31
