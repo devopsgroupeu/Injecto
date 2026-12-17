@@ -40,11 +40,12 @@ ARG TERRAFORM_SHA256_ARM64=858e08c181a76b6b223e8c767a8e983922eebe2d062db949a2de6
 # Debian security fixes the pinned base digest does not carry yet:
 #   zlib1g   CVE-2026-85091,  fixed in 1:1.3.dfsg+really1.3.1-1+deb13u1
 #   libzstd1 CVE-2026-124851, fixed in 1.5.7+dfsg-1+deb13u1
+#   login.defs, passwd (shadow-utils) CVE-2026-150246, fixed in 1:4.17.5-0+deb13u1
 #   Remove a package from `--only-upgrade` once Dependabot bumps the digest to
 #   a rebuild that includes its fix.
 RUN apt-get update && \
     apt-get install -y --no-install-recommends git wget unzip && \
-    apt-get install -y --no-install-recommends --only-upgrade zlib1g libzstd1 && \
+    apt-get install -y --no-install-recommends --only-upgrade zlib1g libzstd1 login.defs passwd && \
     arch="$(dpkg --print-architecture)" && \
     case "$arch" in \
       amd64) sha256="$TERRAFORM_SHA256_AMD64" ;; \
