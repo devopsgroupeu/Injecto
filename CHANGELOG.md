@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.13.17](https://github.com/devopsgroupeu/Injecto/compare/v0.13.16...v0.13.17) (2026-12-17)
+
+### 🏗️ Build System
+
+* **deps:** bump fastapi from 0.165.2 to 0.168.0 in the pip group ([#74](https://github.com/devopsgroupeu/Injecto/issues/74)) ([9211d39](https://github.com/devopsgroupeu/Injecto/commit/9211d39492df02dd4ffff900cd5e42b20bedae2c))
+
 ## [0.13.16](https://github.com/devopsgroupeu/Injecto/compare/v0.13.15...v0.13.16) (2026-12-17)
 
 ### 🐛 Bug Fixes
